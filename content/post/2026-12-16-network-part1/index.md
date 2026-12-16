@@ -1585,7 +1585,7 @@ curl    — взаимодействие с HTTP-приложением
 
 ## Презентация и видео по теме
 
-[Скачать презинтацию](https://github.com/solizarevich/solizarevich.github.io/blob/main/content/post/2026-12-16-network-part1/network-part1.pdf)
+[Скачать презентацию](https://github.com/solizarevich/solizarevich.github.io/blob/main/content/post/2026-12-16-network-part1/network-part1.pdf)
 
 ➡️[Rutube](https://rutube.ru/video/31c0b3246bc6679c9c9d137c50a971b6/)
 
